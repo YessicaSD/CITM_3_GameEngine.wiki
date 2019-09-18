@@ -10,6 +10,10 @@ They should be enum class
 
 Separated in a new line if there are more than 3 conditions.
 
+## Intendation style
+
+Tabs is the intendation space.
+
 ## Naming
 
 ### Variables
