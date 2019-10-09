@@ -18,8 +18,8 @@ Tabs is the intendation space.
 
 ### Variables
 
-Starting with a lowercase letter using camel case.
-Ex. playerToFollow
+Lowercase letters separated by '_'.
+Ex. player_to_follow
 
 ### Functions
 
