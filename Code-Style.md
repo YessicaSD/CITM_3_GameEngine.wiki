@@ -52,11 +52,13 @@ Header files must follow this order:
 1. includes with <>
 2. includes with ""
 3. define
-4. class declaration
-5. public functions
-6. private functions
-7. public variables
-8. private variables
+4. forward declarations of classes
+5. typedefs
+6. class declaration
+7. public functions
+8. private functions
+9. public variables
+10. private variables
 
 # Prefixes
 
