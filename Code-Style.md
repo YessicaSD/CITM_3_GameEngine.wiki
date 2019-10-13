@@ -52,7 +52,7 @@ Header files must follow this order:
 1. includes with <>
 2. includes with ""
 3. define
-4. forward declarations of classes
+4. forward declarations of classes and structs
 5. typedefs
 6. class declaration
 7. public functions
