@@ -1,20 +1,18 @@
-# Code Style
+# General
 
-## General
-
-### Enums
+## Enums
 
 They should be enum class
 
-### Conditionals
+## Conditionals
 
 Separated in a new line if there are more than 3 conditions.
 
-## Intendation style
+# Intendation style
 
 Tabs is the intendation space.
 
-## If statements
+# If statements
 
 If statements must have curly braces in an individual line.
 Ex.
@@ -26,29 +24,29 @@ if(true)
 }
 ```
 
-## Naming
+# Naming
 
-### Files
+## Files
 
 The file names (.h and .cpp) must match the class' name.
 
-### Variables
+## Variables
 
 Lowercase letters separated by '_'.
 Ex. player_to_follow
 
-### Functions
+## Functions
 
 Starting with an uppercase letter and using camel case.
 Ex. FollowPlayer()
 
-### Enum
+## Enum
 
 Enum cases should be written in uppercase letter and using underscores instead of spaces
 
-## Order
+# Order
 
-### Header files
+## Header files
 
 Header files must follow this order:
 1. includes with <>
@@ -65,6 +63,6 @@ Header files must follow this order:
 Certain classes will need a prefix before their name, both in its files (.h and .cpp) and in the class itself.
 
 These are:
-- Module: For classes that inherit from class Module.
-- Panel: For classes that inherit from class Panel.
-- Component: For classes that inherit from class Component.
+- **Module:** For classes that inherit from class Module.
+- **Panel:** For classes that inherit from class Panel.
+- **Component:** For classes that inherit from class Component.
