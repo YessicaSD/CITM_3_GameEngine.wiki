@@ -14,7 +14,23 @@ Separated in a new line if there are more than 3 conditions.
 
 Tabs is the intendation space.
 
+## If statements
+
+If statements must have curly braces in an individual line.
+Ex.
+
+```
+if(true)
+{
+
+}
+```
+
 ## Naming
+
+### Files
+
+The file names (.h and .cpp) must match the class' name.
 
 ### Variables
 
@@ -29,3 +45,26 @@ Ex. FollowPlayer()
 ### Enum
 
 Enum cases should be written in uppercase letter and using underscores instead of spaces
+
+## Order
+
+### Header files
+
+Header files must follow this order:
+1. includes with <>
+2. includes with ""
+3. define
+4. class declaration
+5. public functions
+6. private functions
+7. public variables
+8. private variables
+
+# Prefixes
+
+Certain classes will need a prefix before their name, both in its files (.h and .cpp) and in the class itself.
+
+These are:
+- Module: For classes that inherit from class Module.
+- Panel: For classes that inherit from class Panel.
+- Component: For classes that inherit from class Component.
