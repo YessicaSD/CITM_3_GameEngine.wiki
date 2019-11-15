@@ -51,7 +51,7 @@ Enum cases should be written in uppercase letter and using underscores instead o
 Header files must follow this order:
 1. includes with <>
 2. includes with ""
-3. define
+3. defines
 4. forward declarations of classes and structs
 5. typedefs
 6. class declaration
@@ -59,6 +59,7 @@ Header files must follow this order:
 8. private functions
 9. public variables
 10. private variables
+11. friend classes
 
 # Prefixes
 
@@ -68,3 +69,4 @@ These are:
 - **Module:** For classes that inherit from class Module.
 - **Panel:** For classes that inherit from class Panel.
 - **Component:** For classes that inherit from class Component.
+- **Resource:** For classes that inherit from class Resource.
