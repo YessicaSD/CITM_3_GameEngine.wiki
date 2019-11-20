@@ -70,3 +70,10 @@ These are:
 - **Panel:** For classes that inherit from class Panel.
 - **Component:** For classes that inherit from class Component.
 - **Resource:** For classes that inherit from class Resource.
+
+# LOG messages
+Use
+- "Success" do**ing** something + specifiers. When we perform a task correctly.
+Ex. LOG(Success loading mesh from: %s, path);
+- "Error" do**ing** something + specifiers. When a task fails.
+Ex. LOG("Error loading mesh from %s, path");
