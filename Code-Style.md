@@ -73,7 +73,15 @@ These are:
 
 # LOG messages
 Use
-- "Success" do**ing** something + specifiers. When we perform a task correctly.
+- When we perform a task correctly
+
+"Success" do**ing** something + specifiers
+```
 Ex. LOG(Success loading mesh from: %s, path);
-- "Error" do**ing** something + specifiers. When a task fails.
+```
+- When a task fails
+
+"Error" do**ing** something + specifiers.
+```
 Ex. LOG("Error loading mesh from %s, path");
+```
